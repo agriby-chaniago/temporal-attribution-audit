@@ -1,0 +1,23 @@
+{
+  "bug": "Path object incorrectly subscripted in LOAD paths comprehension",
+  "fix": "ROOT / item['path']",
+  "reproduced_on_synthetic_path_metadata": true,
+  "synthetic_loader_regression_passed": true,
+  "synthetic_four_stage_checks_passed": 420,
+  "generated_notebook_valid": true,
+  "generated_cells_changed_zero_based": [
+    3,
+    5
+  ],
+  "scientific_specification_unchanged": true,
+  "all_other_notebook_cell_sources_unchanged": true,
+  "all_new_cells_unexecuted": true,
+  "unresolved_global_names": [],
+  "builder_sha256": "99c797f3c94b0ca1a412084774fc35095d8d6293983ae68ef597ef8af6402e33",
+  "notebook_sha256": "4dde187a3af96085a1fb388c3344855c8fba104b4a87dd5dd9fcaf18b3207d05",
+  "prior_notebook_archive": "plans/attention_selection_sensitivity_20261112/repair_archive/0fe89741687c9389c30a36f8974968a6ef6cc001ec5dd988941b86e429e8261b/25_selection_dose_sensitivity.ipynb",
+  "prior_builder_archive": "plans/attention_selection_sensitivity_20261112/repair_archive/d8df84f31cab16a2505c70db128e2a7f6f1e8ee1f9eeb0c72721b74fece622b1/build_nb_25_selection_sensitivity.py",
+  "protected_preexisting_files_unchanged": 2004,
+  "research_analysis_executed": false,
+  "prior_validation_reports": "Initial preparation reports describe the previous generated revision; this report covers the path repair."
+}

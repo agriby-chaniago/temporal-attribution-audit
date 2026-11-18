@@ -1,0 +1,81 @@
+{
+  "format_version": 1,
+  "analysis_kind": "ADDITIONAL_EXPLORATORY_SELECTION_DOSE_V1",
+  "analysis_status": "additional_exploratory_after_replication_results_known",
+  "public_preregistration": false,
+  "old_preregistration_changed": false,
+  "cohorts": [
+    "newhandpd",
+    "uci395"
+  ],
+  "architectures": [
+    "gru",
+    "mamba2"
+  ],
+  "maskers": [
+    "train_donor",
+    "train_median"
+  ],
+  "primary_analysis_unchanged": true,
+  "original_bootstrap": {
+    "n_boot": 5000,
+    "seed": 2102
+  },
+  "sensitivity_bootstrap": {
+    "n_boot": 5000,
+    "seed": 2502
+  },
+  "confidence": 0.95,
+  "min_ci_subjects": 10,
+  "replay_atol": 1e-08,
+  "replay_rtol": 1e-08,
+  "normalization_floor": 1e-08,
+  "dose_calipers": [
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "original_dose_caliper": 0.05,
+  "normalized_missing_mean_grid": [
+    -2.0,
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "raw_D_missing_mean_grid": [
+    -5.0,
+    -2.0,
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    5.0
+  ],
+  "scenario_grid_role": "Illustrative coordinates, not practical-benefit thresholds or plausible missing-effect limits",
+  "diagnostic_features": [
+    "duration_seconds",
+    "n_patches",
+    "confidence",
+    "normalized_entropy",
+    "max_mass",
+    "mean_requested_rms",
+    "max_relative_dose_gap",
+    "mean_mask_jaccard",
+    "label"
+  ],
+  "dose_chunk_rows": 100000,
+  "new_p_values": false,
+  "new_CI_multiplicity_adjustment": "none; exploratory pointwise intervals",
+  "propensity_model_or_IPW": "not fitted; no missing-at-random correction claimed",
+  "training": false,
+  "model_inference": false,
+  "new_interventions": false
+}

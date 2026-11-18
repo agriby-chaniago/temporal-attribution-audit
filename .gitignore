@@ -20,6 +20,8 @@ __pycache__/
 # ── Materi pihak ketiga ──────────────────────────────────────────────────────
 # Panduan dan templat institusi, hak cipta pihak lain.
 format_penulisan/
+Format Penulisan Array/
+Guide/
 
 # Naskah/slide/lembar kerja milik penulis lain, dipakai hanya sebagai pembanding
 # gaya penulisan manusia saat audit. Bukan artefak studi ini, bukan hak kami.
@@ -67,6 +69,7 @@ results/attention_replication20/
 results/attention_replication20_fast/
 results/attention_replication20_models/
 results/attention_replication20_resume/
+results/attention_selection_sensitivity/
 results/calibration_oof/
 results/e0_e1/
 results/e1_e2_rms_bridge/

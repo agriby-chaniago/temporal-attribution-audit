@@ -1,0 +1,125 @@
+{
+  "checks": [
+    {
+      "cohort": "newhandpd",
+      "file": "record_manifest.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "model_inventory.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "directed_seed_schedule.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "swap_pair_curves.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "swap_placebo_pairs.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "swap_dose_per_background.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "primary_mean_D_unadjusted.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "secondary_mean_contrasts.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "matching_coverage.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "eligible_excluded_characteristics.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "placebo_contrasts.csv",
+      "matches": true
+    },
+    {
+      "cohort": "newhandpd",
+      "file": "analysis_manifest.json",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "record_manifest.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "model_inventory.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "directed_seed_schedule.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "swap_pair_curves.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "swap_placebo_pairs.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "swap_dose_per_background.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "primary_mean_D_unadjusted.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "secondary_mean_contrasts.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "matching_coverage.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "eligible_excluded_characteristics.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "placebo_contrasts.csv",
+      "matches": true
+    },
+    {
+      "cohort": "uci395",
+      "file": "analysis_manifest.json",
+      "matches": true
+    }
+  ],
+  "research_statistics_computed": false
+}

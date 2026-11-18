@@ -1,0 +1,188 @@
+{
+  "cohorts": {
+    "newhandpd": {
+      "directory": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726",
+      "design_id": "9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5",
+      "runtime_id": "5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b",
+      "execution_id": "0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726",
+      "n_records": 264,
+      "n_subjects": 66,
+      "n_checkpoints": 200,
+      "primary_training_seeds": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "files": {
+        "record_manifest.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/record_manifest.csv",
+          "sha256": "2ff764ec6a9adeda8924b57c59f758afff17682f62964042ac9c776cda7d5e49",
+          "bytes": 37745
+        },
+        "model_inventory.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/model_inventory.csv",
+          "sha256": "44f8327e522122d7c0c2f36b7ac31240c9a7d6b7f14816f48cea935854ebc122",
+          "bytes": 64403
+        },
+        "directed_seed_schedule.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/directed_seed_schedule.csv",
+          "sha256": "08e7459fa3ec600c887790376d5e2a88ac65b1325487a18779c4efaea01962b1",
+          "bytes": 10467
+        },
+        "swap_pair_curves.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/swap_pair_curves.csv",
+          "sha256": "a4d37f9f982fc93d7a803f829ac58d4c94ea55514eae2211db53ff6ec436c08f",
+          "bytes": 66187978
+        },
+        "swap_placebo_pairs.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/swap_placebo_pairs.csv",
+          "sha256": "7bf776458a505ecaa584804948a4b39224dcd07fd1f9ebf0527b76d388f8bae2",
+          "bytes": 90635863
+        },
+        "swap_dose_per_background.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/swap_dose_per_background.csv",
+          "sha256": "b5a619cf464c23b1ba7356c7ec98a136fc909c2f1fba1e93a2367d7b08a62f60",
+          "bytes": 764155302
+        },
+        "primary_mean_D_unadjusted.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/primary_mean_D_unadjusted.csv",
+          "sha256": "e9a4ec1d5f53f0b431b47f6a2978f458eb9bae263a7d7abce0439d13d450352c",
+          "bytes": 899
+        },
+        "secondary_mean_contrasts.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/secondary_mean_contrasts.csv",
+          "sha256": "39c16a559f71f20c93cbff0f3135cf9ab33c229efd7c4d1473a84272337ec7f7",
+          "bytes": 17259
+        },
+        "matching_coverage.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/matching_coverage.csv",
+          "sha256": "51c51bf97775d23332f5fd440ba0da49cfd2b7205c82ecb75107b660f3cf56a3",
+          "bytes": 684
+        },
+        "eligible_excluded_characteristics.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/eligible_excluded_characteristics.csv",
+          "sha256": "3b2d8809b058da98da7492205f15027c5644a3440779ac8cfe66576d32b5c359",
+          "bytes": 5135
+        },
+        "placebo_contrasts.csv": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/placebo_contrasts.csv",
+          "sha256": "8155824e7148c9f01fee4a1f1cfffec07eca119711ca9f4ecc85cbd25775f19a",
+          "bytes": 1953
+        },
+        "analysis_manifest.json": {
+          "path": "results/attention_replication20_resume/newhandpd/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/analysis_manifest.json",
+          "sha256": "fe0a591d65322d2937bea554f515ac0b15358520656d9885b45e064c6398a5a3",
+          "bytes": 7197
+        }
+      }
+    },
+    "uci395": {
+      "directory": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726",
+      "design_id": "9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5",
+      "runtime_id": "5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b",
+      "execution_id": "0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726",
+      "n_records": 77,
+      "n_subjects": 76,
+      "n_checkpoints": 200,
+      "primary_training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "files": {
+        "record_manifest.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/record_manifest.csv",
+          "sha256": "454ce942245a422a46ed7ad381756c9fb91b2efe48912600206ac55ffbc746aa",
+          "bytes": 11656
+        },
+        "model_inventory.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/model_inventory.csv",
+          "sha256": "5620b770cf5a283bc37a7cad9298bd2ad8886458830c6b0edff72925bde642b0",
+          "bytes": 65273
+        },
+        "directed_seed_schedule.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/directed_seed_schedule.csv",
+          "sha256": "6861a39f88244378e3dde802944d5139bf66c33e895e9078752f2dd05abc3850",
+          "bytes": 9813
+        },
+        "swap_pair_curves.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/swap_pair_curves.csv",
+          "sha256": "7cdcdac1b8b066e84b23a46f5ec79b7260e220a46fe2733141ddb9e8c0f1e00d",
+          "bytes": 19753289
+        },
+        "swap_placebo_pairs.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/swap_placebo_pairs.csv",
+          "sha256": "8748762f121f3db3d5ae29abaec231728c623682d421ea5bd4514b2d8c1d088d",
+          "bytes": 27037450
+        },
+        "swap_dose_per_background.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/swap_dose_per_background.csv",
+          "sha256": "42501b2a071e58e3c0c7337d75a78c766bd2c9fb79374eb84f96cce0517f3145",
+          "bytes": 209138232
+        },
+        "primary_mean_D_unadjusted.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/primary_mean_D_unadjusted.csv",
+          "sha256": "7cfecd750a200dc506b01f8b78eb214796c4e6b97700c3f80cca85c5dad046e6",
+          "bytes": 890
+        },
+        "secondary_mean_contrasts.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/secondary_mean_contrasts.csv",
+          "sha256": "e85d585ec6edf1677f4317f1ca4432aae321147abb6cb34c13b40367e330c27e",
+          "bytes": 17033
+        },
+        "matching_coverage.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/matching_coverage.csv",
+          "sha256": "6eb451506243c3abcf7bef4322f70d528e030c703b19f872cabb37d71b86a11e",
+          "bytes": 656
+        },
+        "eligible_excluded_characteristics.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/eligible_excluded_characteristics.csv",
+          "sha256": "bbc0df52874cd5973fe218cd80b311e4e4a4208e4d8444865c20149d9a3b1dcb",
+          "bytes": 5003
+        },
+        "placebo_contrasts.csv": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/placebo_contrasts.csv",
+          "sha256": "bcecab8ab395cc78077cdbb4cff44758d2f8c22ff113c9e3a3a23419542b052e",
+          "bytes": 1896
+        },
+        "analysis_manifest.json": {
+          "path": "results/attention_replication20_resume/uci395/9f048349d216342f9280825fa3e12dea0fbcb8eeeac3387efccead22f3b540f5/5b4141580bb4d3e8c061bd977968b4c2b8b02576195373a7e75db771f89ab53b/0082ecd5671e689ea2325bb0d45ed2ecfdffd7622ebc487e2edbbc2b0def0726/analysis_manifest.json",
+          "sha256": "199e69e3f20ff2b5a1071db5923ef5c24110acc22abf0f36991beb6027e605c3",
+          "bytes": 7201
+        }
+      }
+    }
+  },
+  "scope": "Pinned completed parent outputs. No effect estimates computed in preparing pins."
+}

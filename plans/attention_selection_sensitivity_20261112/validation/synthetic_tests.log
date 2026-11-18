@@ -1,0 +1,5 @@
+Command: rtk proxy .venv/bin/python scripts/build_nb_25_selection_sensitivity.py --self-test --check-only
+Exit status: 0
+Synthetic helper checks passed. No study artifact was opened or analyzed.
+Synthetic four-stage integration checks passed (420 checks). Temporary fake CSVs removed.
+Notebook syntax/schema validated: 17 cells. No research cells executed.
