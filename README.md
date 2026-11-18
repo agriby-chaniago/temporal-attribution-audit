@@ -22,7 +22,9 @@ with controls matched for the amount and temporal geometry of the input change.
 - **Interpretation:** attention rankings retain some intervention relevance
   when transferred, while the target's own ranking has a larger average
   advantage in the stored primary report. Matching coverage and condition-specific
-  placebo/dose results limit the represented comparisons.
+  placebo/dose results limit the represented comparisons. The completed
+  selection/dose follow-up adds assumption-indexed completion scenarios and
+  common-support diagnostics without changing the eight primary contrasts.
 
 The audit separates output reproducibility, map reproducibility and
 intervention-ranking relevance. It does not use classification AUROC as a
@@ -42,15 +44,19 @@ reproduction.
 | Current replication protocol | [19 October plan](plans/attention_audit_replication20_20261019/PROTOCOL.md) |
 | Latest execution amendment | [23 October strict-resume plan](plans/attention_replication20_resume_20261023/README.md) |
 | Joint primary results | [Result index](docs/PUBLIC_ARTIFACTS.md#replication-results) |
+| Completed selection/dose follow-up | [Results and publication scope](docs/SELECTION_DOSE_FOLLOWUP.md) |
+| Current manuscript/editorial status | [V16 status and supervisor audit](docs/MANUSCRIPT_STATUS.md) |
 | Integrity review | [25 October post-run review](reports/replication20_postrun_review_20261025/README.md) |
 | Environment | [SETUP.md](SETUP.md) |
 | Dataset access and attribution | [LISENSI-DATA.md](LISENSI-DATA.md) |
 
 ## Dates and analysis status
 
-This repository update was published on **12 November 2026**. The dated run
-folders retain their original UTC timestamps and result bytes. Commits use the
-actual publication time; the experiment timeline is documented separately.
+The latest repository update is **18 November 2026**. The previous curated
+publication was on 12 November. Dated run folders retain their original UTC
+timestamps and result bytes. Commits use the actual publication time; the
+experiment timeline is documented separately. The selection/dose run completed
+on 12 November, before its publication in this update.
 
 The three-seed additions remain exploratory. The twenty-seed extension was
 specified locally before its new outcomes, after discovery results were known.
@@ -84,10 +90,11 @@ A fresh clone does not include the checkpoints and cached inputs required for
 exact replay. See the [workflow](docs/WORKFLOW.md) and
 [availability map](docs/PUBLIC_ARTIFACTS.md) for requirements.
 
-The current sequential entry points are notebooks **21, 22_resume, 23_resume,
-24_resume**. The original and FAST variants are retained as execution history.
-Only the resume variants are the final completed extended runs. **No experiment
-was rerun to perform this GitHub update.**
+The extension entry points are notebooks **21, 22_resume, 23_resume, 24_resume**.
+Notebook **25** is the completed additional selection/dose analysis of their
+stored tables. The original and FAST variants remain as execution history.
+Only the resume variants are the final completed extension runs. No builder,
+notebook or scientific analysis was executed for this GitHub update.
 
 ## Historical release and citation
 

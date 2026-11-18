@@ -1,0 +1,84 @@
+{
+  "publication_date": "2026-11-18",
+  "publication_timezone": "Asia/Jakarta",
+  "base_commit": "624bf37835d4a93cb281d396b285c87a98e3ba15",
+  "complete_analysis_id": "6a657d92408109eb4d3c5851af11679cc25700dc441492679affdbf9efd9aa54",
+  "original_run_completed_utc": "2026-11-12T09:00:36.282425+00:00",
+  "source_files": 14,
+  "result_files": 24,
+  "new_original_hash_entries": 38,
+  "published_file_ledger_entries": 415,
+  "notebooks_modified": false,
+  "builders_executed": false,
+  "notebooks_executed": false,
+  "training_performed": false,
+  "inference_performed": false,
+  "interventions_performed": false,
+  "bootstrap_performed": false,
+  "scientific_estimates_recomputed": false,
+  "checks": [
+    {
+      "check": "Completed exploratory run and unchanged primary family",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All original completed-run output hashes",
+      "passed": true,
+      "detail": {
+        "files": 60,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "Builder/specification/input-pin identities match completed manifest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Current notebook schema, code syntax and executed status",
+      "passed": true,
+      "detail": {
+        "code_cells": 9,
+        "notebook_executed_during_publication": false
+      }
+    },
+    {
+      "check": "Stored alignment checks passed",
+      "passed": true,
+      "detail": {
+        "checks": 663
+      }
+    },
+    {
+      "check": "Stored baseline replay agrees with original eight results",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Selected result CSVs are aggregate rather than subject/record rows",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Allowlist excludes unpublished manuscripts, weights, caches and files above 10 MiB",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Bounded credential-marker screen",
+      "passed": true,
+      "detail": {
+        "flagged_paths": [],
+        "limitation": "Does not prove absence of all sensitive content."
+      }
+    }
+  ],
+  "status": "passed",
+  "n_static_checks": 9,
+  "n_static_failures": 0,
+  "public_manuscript_published": false,
+  "full_replay_package_released": false,
+  "zenodo_release_created": false,
+  "bounded_checks_note": "Original SVG files retain renderer-generated trailing whitespace to preserve manifest hashes. Documentation and non-SVG staged files pass git diff --check."
+}

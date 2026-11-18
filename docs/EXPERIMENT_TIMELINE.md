@@ -1,7 +1,7 @@
 # Experiment and publication timeline
 
 Run times are copied from completed manifests. They are UTC, not inferred commit
-or file-modification dates. The public Git update is dated 12 November 2026.
+or file-modification dates. Public Git updates occurred on 12 and 18 November 2026.
 Earlier plans were local records; this upload does not make them publicly
 preregistered. Historical Git commits and releases are not rewritten.
 
@@ -24,6 +24,9 @@ preregistered. Historical Git commits and releases are not rewritten.
 | Joint primary report | 2026-10-25T07:31:18.047187Z (run ID) | Eight primary strata and Holm family |
 | Integrity review | 2026-10-25T07:48:34.419576+00:00 | Stored-file/hash verification, not a model replay |
 | Public repository update | 2026-11-12 | Thematic commits at actual commit time; no experiment rerun |
+| Selection/dose follow-up | 2026-11-12T09:00:36.282425+00:00 | Additional exploratory analysis of completed tables; original eight primary tests unchanged |
+| Manuscript editorial revision | 2026-11-14 (dated V16 record) | Private main/supplement reorganized; not a new scientific run |
+| Follow-up publication | 2026-11-18 | Existing notebook, protocol and aggregate follow-up outputs published; no research recomputation |
 
 ## Interpreting the history
 
@@ -34,6 +37,7 @@ analyses. The extension retains its recorded status
 and interruptions in original/FAST notebooks remain visible as execution history.
 The final resume notebooks are complete.
 
-The local manuscript later progressed to V9. Private manuscript files are not
-part of this Git update. Their age, version names or formatting checks are not
-new empirical outcomes.
+The local manuscript has progressed to V16. Private manuscript files are not
+part of this Git update. Their age, version names and formatting checks are not
+new empirical outcomes. The [manuscript status](MANUSCRIPT_STATUS.md) records the
+current editorial scope without publishing the draft or changing dated results.

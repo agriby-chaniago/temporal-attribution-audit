@@ -19,6 +19,15 @@ is a publication boundary, not an incomplete experiment. `latest_complete.json`
 identifies a complete local run; it does not assert that all that run's files
 were uploaded.
 
+## Selection/dose publication — 18 November 2026
+
+The 18 November 2026 addition publishes the completed notebook-25 source,
+protocol/repair history, eleven top-level aggregate CSVs, its original manifest,
+and twelve saved PDF/SVG figures. The
+[selection/dose index](SELECTION_DOSE_FOLLOWUP.md) identifies the run and the
+detailed outputs retained locally. Its complete manifest contains hashes for
+60 original outputs; publication does not imply every listed output is in Git.
+
 ## Included
 
 - Original builders, required audit modules, research notebooks and focused test

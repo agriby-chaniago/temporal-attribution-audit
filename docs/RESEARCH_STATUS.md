@@ -1,6 +1,6 @@
 # Current research status
 
-Publication update: 12 November 2026. Experiment dates below come from the stored
+Publication update: 18 November 2026. Experiment dates below come from the stored
 run manifests. This Git publication occurs after those experiments; it does not
 provide a contemporaneous public registration.
 
@@ -56,6 +56,29 @@ to the historical ten-seed bank and the three-seed discovery bank; calibration
 of the twenty-seed replication bank has not been computed. Brier measures
 overall probability quality, not calibration alone.
 
+## Completed selection and dose sensitivity
+
+The additional analysis completed on 12 November 2026 and is published in this
+18 November update. Its stored eight-row baseline replay agrees with the
+original primary estimates and intervals within the recorded tolerance. No
+primary test was added or replaced.
+
+Selection scenarios use the all-planned subject hierarchy and explicit assumed
+effects for hypothetical completed comparisons. Normalized D_H ranges are
+assumption-indexed sensitivity ranges, not confidence intervals or estimated
+effects of excluded pairs. Seven ranges spanning zero do not imply seven
+observed effects are likely to reverse sign. The analysis does not fit a
+missing-at-random selection correction or prove valid controls exist for every
+excluded comparison.
+
+Dose restriction changes effects and represented subjects, recording–target cells
+and source pairs. Nested-support comparisons do not isolate a causal dose effect.
+Common-support placebo summaries compare D, transferred G and real-minus-placebo
+on identical pairs within each reference row. Different references may still
+retain different pairs. These follow-up intervals are exploratory and pointwise;
+they are not part of the primary eight-test Holm family. See the
+[follow-up index](SELECTION_DOSE_FOLLOWUP.md) for original files and omissions.
+
 ## Analysis history
 
 The three-seed additions are exploratory. The extension plan was locked locally
@@ -76,3 +99,4 @@ remain intact. BiMamba-3 is a historical arm, outside the main extended audit.
 - [Notebook and builder map](WORKFLOW.md).
 - [Published artifact scope](PUBLIC_ARTIFACTS.md).
 - [Dataset attribution and handling](../LISENSI-DATA.md).
+- [Current private manuscript status](MANUSCRIPT_STATUS.md).

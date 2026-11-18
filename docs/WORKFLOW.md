@@ -71,6 +71,31 @@ E2 uses the same discovery checkpoints. The changing-function bridge and the
 fixed-target swap must not be merged into one estimand. See
 [research status](RESEARCH_STATUS.md) for interpretation.
 
+## Additional selection/dose follow-up
+
+Notebook `notebooks/25_selection_dose_sensitivity.ipynb` reads the completed
+resume outputs. Its builder is `scripts/build_nb_25_selection_sensitivity.py`.
+The completed run is identified in [the follow-up result index](SELECTION_DOSE_FOLLOWUP.md).
+The [dated protocol](../plans/attention_selection_sensitivity_20261112/PROTOCOL.md)
+was written after the replication results were known; this is exploratory
+follow-up, not a new primary family or retrospective preregistration.
+
+The original plan README and preparation validations retain their preparation-time
+status. The executed notebook and complete result manifest supply the later
+execution record. The repaired loader uses `ROOT / item['path']`; its original
+failed builder/notebook copies remain in `repair_archive/` with their hashes.
+
+No raw input or checkpoint is loaded by notebook 25. It needs pinned completed-run
+tables, including `swap_pair_curves.csv`, `swap_placebo_pairs.csv` and
+`swap_dose_per_background.csv`. Those large detailed inputs are not all in the
+public clone. Publishing the builder and aggregate results therefore does not
+make fresh-clone recomputation complete.
+
+The researcher has already run the notebook. Rebuilding or rerunning it is not
+required to inspect this publication. Source changes must go through its `.py`
+builder; the executed notebook is published byte-for-byte unchanged. Stage receipts
+allow completed stages to be reused when all required local inputs are present.
+
 ## Environment
 
 Use [SETUP.md](../SETUP.md) and the runtime versions stored in the complete
