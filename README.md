@@ -45,7 +45,7 @@ reproduction.
 | Latest execution amendment | [23 October strict-resume plan](plans/attention_replication20_resume_20261023/README.md) |
 | Joint primary results | [Result index](docs/PUBLIC_ARTIFACTS.md#replication-results) |
 | Completed selection/dose follow-up | [Results and publication scope](docs/SELECTION_DOSE_FOLLOWUP.md) |
-| Current manuscript/editorial status | [V18.1 column and figure-label corrections](docs/MANUSCRIPT_STATUS.md) |
+| Current manuscript/editorial status | [V18.2 supplementary reference correction](docs/MANUSCRIPT_STATUS.md) |
 | Versioned archive scope | [Software v2.0.0 release boundary](docs/ARCHIVE_RELEASE_V2.md) |
 | Integrity review | [25 October post-run review](reports/replication20_postrun_review_20261025/README.md) |
 | Environment | [SETUP.md](SETUP.md) |

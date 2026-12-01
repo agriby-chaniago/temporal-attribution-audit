@@ -1,4 +1,4 @@
-# Manuscript status — V18.1
+# Manuscript status — V18.2
 
 Status update: **1 December 2026**. The target remains **Array (Elsevier)**. This page reports the
 editorial state; it does not publish the draft or declare it ready to submit.
@@ -20,6 +20,10 @@ Coverage count labels have no background boxes. V18.1 consistently uses white
 labels inside both bar colours and black outside; its darker orange preserves
 white-text contrast. A post-float column-height correction removes the empty
 left text column reported in V18. No prose, data or research code changed.
+V18.2 repairs a truncated reference in the English supplementary sensitivity-table
+note. It now links to main Table 2. Both main renders remain identical to V18.1;
+no estimate, figure or research notebook changed. A new source/PDF check catches
+literal label keys that do not trigger LaTeX undefined-reference warnings.
 Full-width figures have
 same-page prose introductions, and result figures finish before Discussion.
 
