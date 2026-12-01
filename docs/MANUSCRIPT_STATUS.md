@@ -1,4 +1,4 @@
-# Manuscript status — V18
+# Manuscript status — V18.1
 
 Status update: **1 December 2026**. The target remains **Array (Elsevier)**. This page reports the
 editorial state; it does not publish the draft or declare it ready to submit.
@@ -12,11 +12,15 @@ Parkinsonian Handwriting**.
 The main uses official Elsevier `cas-dc` double-column LaTeX. Supplementary
 material stays separate and single-column with `cas-sc`. Both class files are
 unmodified. Main displays span both columns; equations use `fleqn` with zero
-math indentation. The English main has 13 pages and its separate supplementary
-has 14, including references. The Indonesian review copies are 14 pages each.
+math indentation. The English main has 12 pages and its separate supplementary
+has 14, including references. The Indonesian main has 13 pages and supplementary 14.
 The V18 display revision uses two-line model/replacement labels and unbroken
 numeric interval cells. Dataset group headings free numerical-column space.
-Coverage count labels have no background boxes. Full-width figures have
+Coverage count labels have no background boxes. V18.1 consistently uses white
+labels inside both bar colours and black outside; its darker orange preserves
+white-text contrast. A post-float column-height correction removes the empty
+left text column reported in V18. No prose, data or research code changed.
+Full-width figures have
 same-page prose introductions, and result figures finish before Discussion.
 
 The private working author list now has three names at the user's request.
