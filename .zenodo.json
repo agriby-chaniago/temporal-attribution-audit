@@ -1,0 +1,11 @@
+{
+  "title": "Temporal attention ranking audit: fixed-target cross-seed evaluation",
+  "upload_type": "software",
+  "description": "<p>Version 2.0.0 packages the code, executed research notebooks, locally specified protocols, checkpoint inventories, and selected stored results for a fixed-target audit of temporal attention ranking reuse in Parkinsonian handwriting classification.</p><p>The current audit uses BiGRU and BiMamba-2, separate twenty-seed banks for NewHandPD and UCI 395 SST, five subject-grouped folds, and 400 checkpoint identities. The primary NewHandPD replication excludes discovery seeds 0-2; UCI-SST uses all twenty seeds. Eight primary own-minus-transferred contrasts retain their original Holm adjustment. Additional selection/dose summaries retain their exploratory status. Plans were specified locally; this release is not a public preregistration.</p><p>This is a curated code and summary-results archive, not a complete model-replay bundle. Raw recordings, processed signal caches, checkpoint weights, and large pair-level intervention tables are excluded. Inventories and hashes do not replace these missing replay inputs. See docs/PUBLIC_ARTIFACTS.md and docs/ARTIFACT_AVAILABILITY.csv for the publication boundary, and docs/PUBLISHED_FILE_HASHES.csv for selected original-file hashes.</p><p>The earlier v1.0.0 archive predates the reported audit. Manuscript drafts and private author notes are not included. Code is MIT-licensed; result artifacts, figures, and documentation are CC BY 4.0. Original datasets and third-party components retain their own terms.</p>",
+  "creators": [{"name": "Chaniago, Agriby Diandra"}],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "v2.0.0",
+  "keywords": ["temporal attention", "explainable artificial intelligence", "ranking transfer", "Parkinsonian handwriting", "matched intervention controls", "training-seed variation"],
+  "notes": "Software maintainer credit is continuous with the earlier single-creator software archive. It is distinct from manuscript authorship. Code components retain the repository MIT license; documentation and result artifacts use CC BY 4.0. This deposit does not claim independent scientific replay."
+}

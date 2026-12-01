@@ -63,9 +63,10 @@ newly added original code, notebooks, plans, result files and figures. The
 repository update report records static checks and preservation checks. No
 scientific estimate was recomputed for publication.
 
-## Historical archive
+## Versioned archive
 
-Zenodo v1.0.0 predates these experiments. This update changes the Git main branch
-only. It does not create a new release, DOI, public preregistration or claim that
-Zenodo already contains the twenty-seed run. See the
-[experiment timeline](EXPERIMENT_TIMELINE.md).
+Zenodo v1.0.0 predates these experiments. Software v2.0.0 packages the curated
+current repository for versioned archiving without adding omitted replay
+inputs. See [the release-scope note](ARCHIVE_RELEASE_V2.md) for the release link
+and ingestion checks. No public preregistration is implied. The
+[experiment timeline](EXPERIMENT_TIMELINE.md) retains actual run dates.

@@ -1,7 +1,6 @@
-# Manuscript status — V16
+# Manuscript status — V17
 
-Status update: **18 November 2026**. The private V16 editorial record is dated
-14 November. The target remains **Array (Elsevier)**. This page reports the
+Status update: **1 December 2026**. The target remains **Array (Elsevier)**. This page reports the
 editorial state; it does not publish the draft or declare it ready to submit.
 
 Current working title:
@@ -10,11 +9,21 @@ Parkinsonian Handwriting**.
 
 ## What changed editorially
 
-The English main remains 16 pages. The separate single-column supplementary
-material was consolidated from 25 to 14 pages. The full eight-condition primary
-table moved into the main article, including own/transferred advantages, paired
-D, confidence intervals, eligible pairs and subjects. These are existing
-estimates, not a new analysis.
+The main now uses official Elsevier `cas-dc` double-column LaTeX. Supplementary
+material stays separate and single-column with `cas-sc`. Both class files are
+unmodified. Main displays span both columns; equations use `fleqn` with zero
+math indentation. Both language versions currently have 13 main pages and
+13 supplementary pages, including references. Reordering two supplementary
+displays removes unused space without deleting evidence.
+
+Two JSD displays were re-exported as vectors from the same saved coordinates
+and interval labels. The main eight-condition table retains own/transferred
+advantages, paired D, intervals, eligible pairs and subjects. No estimate changed.
+
+The live Array guide returned HTTP 403. The saved official guide permits
+double-column LaTeX. The current official Elsevier ZIP was downloaded and class
+file identities checked. Availability of the template is not a journal mandate
+to use two columns.
 
 The supplementary now groups recipe/estimators, replication sensitivities,
 matching-selection/dose, placebos and essential context. Negative
@@ -29,10 +38,17 @@ from source-specific explanatory information and physiological validity. D is
 the primary endpoint; transferred G and placebo/JSD analyses retain their
 supporting or secondary roles.
 
-The active bibliography uses relevant sources rather than a numeric quota.
-The current main/supplement union cites 46 journal articles and two original
-dataset-acquisition conference papers. This editorial update did not introduce
-new scientific references or re-verify all metadata externally.
+The main/supplement union still cites 46 journal articles and two original
+dataset-acquisition conference papers. Crossref resolved all 43 cited DOIs.
+Two mathematical-markup differences and one publisher/Crossref year discrepancy
+were documented manually. Five items have no DOI in the source. Publisher
+metadata confirms the JMLR items; the UCI owner confirms the acquisition citation.
+Two TMLR identities are supported by indexed official PDFs, while live OpenReview
+access was restricted. Fresh full-text reinspection is not claimed for them.
+
+Document checks compare 1,603 stored numeric bindings. Flat source ZIPs compile
+in the same local TeX environment and match the project PDFs. These checks are
+document validation, not independent scientific replay.
 
 ## Boundaries and outstanding work
 
@@ -49,5 +65,7 @@ new scientific references or re-verify all metadata externally.
   does not claim that the slides incorporate every later editorial or sensitivity
   refinement. Read this status page and the follow-up index for the current scope.
 
-No new experiment, manuscript PDF upload, GitHub release, Zenodo DOI or public
-preregistration is created by this repository update.
+Software v2.0.0 packages the curated public code and summary-results scope; see
+[the release note](ARCHIVE_RELEASE_V2.md) for archive identity and ingestion
+verification. It does not upload the private manuscript, add replay inputs or
+change any preregistration history.

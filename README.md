@@ -45,18 +45,19 @@ reproduction.
 | Latest execution amendment | [23 October strict-resume plan](plans/attention_replication20_resume_20261023/README.md) |
 | Joint primary results | [Result index](docs/PUBLIC_ARTIFACTS.md#replication-results) |
 | Completed selection/dose follow-up | [Results and publication scope](docs/SELECTION_DOSE_FOLLOWUP.md) |
-| Current manuscript/editorial status | [V16 status and supervisor audit](docs/MANUSCRIPT_STATUS.md) |
+| Current manuscript/editorial status | [V17 formatting and verification status](docs/MANUSCRIPT_STATUS.md) |
+| Versioned archive scope | [Software v2.0.0 release boundary](docs/ARCHIVE_RELEASE_V2.md) |
 | Integrity review | [25 October post-run review](reports/replication20_postrun_review_20261025/README.md) |
 | Environment | [SETUP.md](SETUP.md) |
 | Dataset access and attribution | [LISENSI-DATA.md](LISENSI-DATA.md) |
 
 ## Dates and analysis status
 
-The latest repository update is **18 November 2026**. The previous curated
-publication was on 12 November. Dated run folders retain their original UTC
-timestamps and result bytes. Commits use the actual publication time; the
-experiment timeline is documented separately. The selection/dose run completed
-on 12 November, before its publication in this update.
+The latest documentation and release preparation is dated **1 December 2026**.
+The most recent added scientific outputs were published on 18 November.
+Dated run folders retain their original UTC timestamps and result bytes.
+Commits use the actual publication time; the experiment timeline is documented
+separately. This formatting/archive update introduces no scientific estimates.
 
 The three-seed additions remain exploratory. The twenty-seed extension was
 specified locally before its new outcomes, after discovery results were known.
@@ -96,14 +97,17 @@ stored tables. The original and FAST variants remain as execution history.
 Only the resume variants are the final completed extension runs. No builder,
 notebook or scientific analysis was executed for this GitHub update.
 
-## Historical release and citation
+## Versioned releases and citation
 
 [![Historical v1.0.0 DOI](https://zenodo.org/badge/1369722984.svg)](https://doi.org/10.5281/zenodo.22763717)
 
-The Zenodo v1.0.0 release predates the October audits. It must not be cited as an
-archive of the current twenty-seed runs. Its original citation is preserved in
-[the historical README](docs/history/README_20260929.md). No new Zenodo release
-or public preregistration is created by this update.
+Software **v2.0.0** identifies the curated current code and summary-results
+release. Its [archive-scope note](docs/ARCHIVE_RELEASE_V2.md) distinguishes release
+publication from verified Zenodo ingestion. The Zenodo v1.0.0 release predates
+the October audits and must not be cited as an archive of the twenty-seed runs.
+Its original citation is preserved in
+[the historical README](docs/history/README_20260929.md). Public archiving does
+not change the original analysis history or create a preregistration.
 
 The current manuscript author order is Agriby Diandra Chaniago, Purwono,
 Annastasya Nabila Elsa Wulandari, and Alfian Ma’arif. Historical publications and
