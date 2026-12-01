@@ -99,11 +99,13 @@ notebook or scientific analysis was executed for this GitHub update.
 
 ## Versioned releases and citation
 
-[![Historical v1.0.0 DOI](https://zenodo.org/badge/1369722984.svg)](https://doi.org/10.5281/zenodo.22763717)
+[![Software v2.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706598.svg)](https://doi.org/10.5281/zenodo.24706598)
 
-Software **v2.0.0** identifies the curated current code and summary-results
-release. Its [archive-scope note](docs/ARCHIVE_RELEASE_V2.md) distinguishes release
-publication from verified Zenodo ingestion. The Zenodo v1.0.0 release predates
+Software **v2.0.0** is archived at **[10.5281/zenodo.24706598](https://doi.org/10.5281/zenodo.24706598)**.
+The deposited ZIP checksum and all 745 files were verified against the public
+release candidate. Its [archive-scope note](docs/ARCHIVE_RELEASE_V2.md) and
+[verification receipt](docs/ZENODO_RELEASE_V2_RECEIPT.json) record that check.
+The Zenodo v1.0.0 release predates
 the October audits and must not be cited as an archive of the twenty-seed runs.
 Its original citation is preserved in
 [the historical README](docs/history/README_20260929.md). Public archiving does

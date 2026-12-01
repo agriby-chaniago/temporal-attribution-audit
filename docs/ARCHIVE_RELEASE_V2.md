@@ -37,13 +37,18 @@ Inventories are not checkpoint weights.
 ## Version identity and citation
 
 - GitHub release: <https://github.com/agriby-chaniago/temporal-attribution-audit/releases/tag/v2.0.0>.
+- Verified version DOI: <https://doi.org/10.5281/zenodo.24706598>.
 - Existing Zenodo concept: <https://doi.org/10.5281/zenodo.22763717>.
 - Historical version v1.0.0: <https://doi.org/10.5281/zenodo.22763718>.
 
-Zenodo's configured GitHub integration archives published releases. A GitHub
-release URL alone is not proof that Zenodo ingestion has finished. The version
-DOI and deposited file checksum must be checked after ingestion. The old DOI
-continues to identify the historical archive and is not relabelled as current.
+Zenodo ingestion finished on 1 December 2026. The deposited ZIP was downloaded
+and its MD5 checked against the API record. All 745 files match the proposed
+public release byte for byte, with no missing or extra files. The exact code
+commit is `36b7a32d132c5fd5048b319661cce8ab81bf59c4`.
+[The post-publication receipt](ZENODO_RELEASE_V2_RECEIPT.json) is recorded on the
+main branch after the immutable release tag. It is not claimed to have been
+included in its own archived release. The old DOI still identifies the
+historical archive.
 
 Software v2.0.0 and private manuscript V17 are different version systems.
 Formatting the manuscript does not create new scientific results.

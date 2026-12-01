@@ -1,0 +1,21 @@
+{
+  "checked_date": "2026-12-01",
+  "record_id": 24706598,
+  "concept_record_id": "22763717",
+  "doi": "10.5281/zenodo.24706598",
+  "url": "https://zenodo.org/records/24706598",
+  "version": "v2.0.0",
+  "git_commit": "36b7a32d132c5fd5048b319661cce8ab81bf59c4",
+  "tag": "v2.0.0",
+  "filename": "agriby-chaniago/temporal-attribution-audit-v2.0.0.zip",
+  "bytes": 105194190,
+  "md5": "65b1c463d009dcf09cc40a08eb2e980a",
+  "sha256": "eb7ff76c3ca7d12928f8b452d0875118fbcb863cd2e7a7abfa485a9761c062a5",
+  "deposited_checksum_matches": true,
+  "files_compared": 745,
+  "missing": [],
+  "extra": [],
+  "byte_mismatches": [],
+  "public_archive_matches_preflight": true,
+  "scope": "Curated public code and selected results; checkpoint weights, processed caches and large pair-level tables excluded. Not scientific replay."
+}
