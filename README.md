@@ -45,7 +45,7 @@ reproduction.
 | Latest execution amendment | [23 October strict-resume plan](plans/attention_replication20_resume_20261023/README.md) |
 | Joint primary results | [Result index](docs/PUBLIC_ARTIFACTS.md#replication-results) |
 | Completed selection/dose follow-up | [Results and publication scope](docs/SELECTION_DOSE_FOLLOWUP.md) |
-| Current manuscript/editorial status | [V17 formatting and verification status](docs/MANUSCRIPT_STATUS.md) |
+| Current manuscript/editorial status | [V18 display and formatting revision](docs/MANUSCRIPT_STATUS.md) |
 | Versioned archive scope | [Software v2.0.0 release boundary](docs/ARCHIVE_RELEASE_V2.md) |
 | Integrity review | [25 October post-run review](reports/replication20_postrun_review_20261025/README.md) |
 | Environment | [SETUP.md](SETUP.md) |
@@ -111,9 +111,9 @@ Its original citation is preserved in
 [the historical README](docs/history/README_20260929.md). Public archiving does
 not change the original analysis history or create a preregistration.
 
-The current manuscript author order is Agriby Diandra Chaniago, Purwono,
-Annastasya Nabila Elsa Wulandari, and Alfian Ma’arif. Historical publications and
-release credits retain their original authors. The unpublished manuscript
+The working manuscript author order is Agriby Diandra Chaniago, Purwono,
+and Alfian Ma’arif. Final authorship clearance remains pending. Historical
+publications and release credits retain their original authors. The unpublished manuscript
 projects remain excluded from this code publication, except for the original
 calibration analysis source identified in the workflow.
 

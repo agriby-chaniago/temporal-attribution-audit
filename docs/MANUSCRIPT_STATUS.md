@@ -1,4 +1,4 @@
-# Manuscript status — V17
+# Manuscript status — V18
 
 Status update: **1 December 2026**. The target remains **Array (Elsevier)**. This page reports the
 editorial state; it does not publish the draft or declare it ready to submit.
@@ -9,15 +9,22 @@ Parkinsonian Handwriting**.
 
 ## What changed editorially
 
-The main now uses official Elsevier `cas-dc` double-column LaTeX. Supplementary
+The main uses official Elsevier `cas-dc` double-column LaTeX. Supplementary
 material stays separate and single-column with `cas-sc`. Both class files are
 unmodified. Main displays span both columns; equations use `fleqn` with zero
-math indentation. Both language versions currently have 13 main pages and
-13 supplementary pages, including references. Reordering two supplementary
-displays removes unused space without deleting evidence.
+math indentation. The English main has 13 pages and its separate supplementary
+has 14, including references. The Indonesian review copies are 14 pages each.
+The V18 display revision uses two-line model/replacement labels and unbroken
+numeric interval cells. Dataset group headings free numerical-column space.
+Coverage count labels have no background boxes. Full-width figures have
+same-page prose introductions, and result figures finish before Discussion.
 
-Two JSD displays were re-exported as vectors from the same saved coordinates
-and interval labels. The main eight-condition table retains own/transferred
+The private working author list now has three names at the user's request.
+This does not assert final all-author agreement or assign unconfirmed CRediT.
+Published software credits and historical records remain unchanged.
+
+Coverage, JSD, selection and placebo displays were recomposed from the same
+saved values at unchanged font sizes. The main eight-condition table retains own/transferred
 advantages, paired D, intervals, eligible pairs and subjects. No estimate changed.
 
 The live Array guide returned HTTP 403. The saved official guide permits
@@ -46,8 +53,9 @@ metadata confirms the JMLR items; the UCI owner confirms the acquisition citatio
 Two TMLR identities are supported by indexed official PDFs, while live OpenReview
 access was restricted. Fresh full-text reinspection is not claimed for them.
 
-Document checks compare 1,603 stored numeric bindings. Flat source ZIPs compile
-in the same local TeX environment and match the project PDFs. These checks are
+Document checks compare 1,603 stored numeric bindings and the numerical rows
+of all twenty tables. Flat source ZIPs compile in the same local TeX environment
+and match the project PDFs. These checks are
 document validation, not independent scientific replay.
 
 ## Boundaries and outstanding work
